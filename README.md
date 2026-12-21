@@ -4,7 +4,7 @@
 
 This repository presents an **independent, fictional investigation** built from synthetic Microsoft Defender–style telemetry. It demonstrates evidence correlation, analytical reasoning, KQL hunting design, and incident-response planning **without sharing confidential certification-assessment material**.
 
-> **Evidence and limitations:** All events, entities, and indicators are synthetic. A local Python correlation script was executed and checked; the KQL templates have **not** been tested in a live Microsoft Defender tenant. No malicious payload was run, no actual incident was investigated, and no production response action occurred. Drafted with AI assistance and intended for author review.
+> **Evidence and limitations:** All events, entities, and indicators are synthetic. A local Python correlation script was executed and checked; the KQL templates have **not** been tested in a live Microsoft Defender tenant. No malicious payload was run, no actual incident was investigated, and no production response action occurred. 
 
 ## Explore the complete case
 
