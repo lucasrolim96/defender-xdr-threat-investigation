@@ -1,0 +1,3 @@
+Timestamp,DeviceId,DeviceName,ReportId,ActionType,InitiatingProcessId,InitiatingProcessCreationTime,InitiatingProcessFileName,RegistryKey,RegistryValueName,RegistryValueData
+2026-01-15T09:02:17Z,DEMO-WS-07,demo-ws-07.example,401,RegistryValueSet,4512,2026-01-15T09:02:00Z,document-viewer-update.exe,HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run,Demo Viewer,C:\Users\demo.user\Downloads\document-viewer-update.exe
+2026-01-15T09:02:30Z,DEMO-WS-12,demo-ws-12.example,402,RegistryValueSet,4512,2026-01-15T09:02:04Z,approved-updater.exe,HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run,Approved Demo Updater,C:\Program Files\Demo Tools\approved-updater.exe

@@ -1,0 +1,8 @@
+// Initial observe-only detector: suspicious user-launched executable from Downloads.
+// NOT production-ready: covers only one candidate behavior and can match legitimate installers.
+// Tune in approved tenant, require human review; do not automate remediation.
+DeviceProcessEvents
+| where ActionType == "ProcessCreated"
+| where InitiatingProcessFileName =~ "explorer.exe"
+| where FileName endswith ".exe" and FolderPath contains @"\Downloads\"
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1, ProcessId, ProcessCreationTime, AccountName, AccountSid

@@ -1,0 +1,15 @@
+// Hunt: candidate process setting a Run value referring to its own image path.
+let Candidate = DeviceProcessEvents
+| where Timestamp > ago(7d) and ActionType == "ProcessCreated"
+| where InitiatingProcessFileName =~ "explorer.exe"
+| where FileName endswith ".exe" and FolderPath contains @"\Downloads\"
+| where isnotnull(ProcessCreationTime)
+| project DeviceId, ActorPid=ProcessId, ActorStart=ProcessCreationTime, ExecTime=Timestamp, ExecReportId=ReportId, ExecPath=tolower(FolderPath);
+DeviceRegistryEvents
+| where Timestamp > ago(7d) and ActionType == "RegistryValueSet"
+| where RegistryKey endswith @"\Run"
+| project DeviceId, ActorPid=InitiatingProcessId, ActorStart=InitiatingProcessCreationTime,
+          RegistryTime=Timestamp, RegistryReportId=ReportId, RegistryKey, RegistryValueName, RegistryValueData
+| join kind=inner Candidate on DeviceId, ActorPid, ActorStart
+| where RegistryTime >= ExecTime and tolower(RegistryValueData) == ExecPath
+| project DeviceId, RegistryTime, ExecReportId, RegistryReportId, ActorPid, ActorStart, RegistryKey, RegistryValueName, RegistryValueData

@@ -1,0 +1,6 @@
+Timestamp,DeviceId,DeviceName,ReportId,ActionType,InitiatingProcessId,InitiatingProcessCreationTime,InitiatingProcessFileName,RemoteIP,RemotePort
+2026-01-15T09:00:02Z,DEMO-WS-07,demo-ws-07.example,301,ConnectionSuccess,3900,2026-01-15T08:59:30Z,msedge.exe,192.0.2.10,443
+2026-01-15T09:02:05Z,DEMO-WS-07,demo-ws-07.example,302,ConnectionSuccess,4512,2026-01-15T09:02:00Z,document-viewer-update.exe,203.0.113.42,443
+2026-01-15T09:02:08Z,DEMO-WS-12,demo-ws-12.example,303,ConnectionSuccess,4512,2026-01-15T09:02:04Z,approved-updater.exe,198.51.100.20,443
+2026-01-15T09:04:00Z,DEMO-WS-07,demo-ws-07.example,304,ConnectionSuccess,4512,2026-01-15T09:02:00Z,document-viewer-update.exe,203.0.113.42,443
+2026-01-15T09:22:10Z,DEMO-WS-07,demo-ws-07.example,305,ConnectionSuccess,4512,2026-01-15T09:22:00Z,approved-updater.exe,198.51.100.20,443

@@ -1,0 +1,10 @@
+// Hunt: executable launched from Downloads by Explorer; broad candidate, not a verdict.
+// Live template. Validate schema and results with authorized data; not tenant-tested.
+DeviceProcessEvents
+| where Timestamp > ago(7d)
+| where ActionType == "ProcessCreated"
+| where InitiatingProcessFileName =~ "explorer.exe"
+| where FileName endswith ".exe" and FolderPath contains @"\Downloads\"
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
+          ProcessId, ProcessCreationTime, InitiatingProcessFileName, AccountName
+| order by Timestamp desc

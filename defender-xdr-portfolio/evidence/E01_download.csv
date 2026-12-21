@@ -1,0 +1,2 @@
+Timestamp,DeviceId,DeviceName,ReportId,ActionType,FileName,FolderPath,SHA1,InitiatingProcessFileName,FileOriginUrl
+2026-01-15T09:00:10Z,DEMO-WS-07,demo-ws-07.example,101,FileCreated,document-viewer-update.exe,C:\Users\demo.user\Downloads\document-viewer-update.exe,a76d2a065ed0f0ec3804a7ad259cb4613ff89eba,msedge.exe,https://downloads.example/document-viewer-update.exe

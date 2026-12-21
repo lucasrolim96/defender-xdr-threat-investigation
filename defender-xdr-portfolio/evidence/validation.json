@@ -1,0 +1,18 @@
+{
+  "data_origin": "Synthetic fixtures, generated locally; not exported from Microsoft Defender",
+  "table_counts": {
+    "DeviceFileEvents": 3,
+    "DeviceProcessEvents": 5,
+    "DeviceNetworkEvents": 5,
+    "DeviceRegistryEvents": 2
+  },
+  "total_records": 15,
+  "candidate_processes": 1,
+  "matched_downloads": 1,
+  "matched_network_events": 2,
+  "matched_registry_events": 1,
+  "timeline_events": 5,
+  "same_pid_other_device_excluded": true,
+  "reused_pid_same_device_excluded": true,
+  "tested": "Python correlation assertions passed; KQL templates not executed in Defender"
+}

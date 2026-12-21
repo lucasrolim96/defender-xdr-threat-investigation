@@ -1,0 +1,6 @@
+Timestamp,Source,ReportId,Observation
+2026-01-15T09:00:10Z,DeviceFileEvents,101,Browser creates executable
+2026-01-15T09:02:00Z,DeviceProcessEvents,202,Explorer starts executable
+2026-01-15T09:02:05Z,DeviceNetworkEvents,302,Successful outbound connection
+2026-01-15T09:02:17Z,DeviceRegistryEvents,401,Run-key value recorded
+2026-01-15T09:04:00Z,DeviceNetworkEvents,304,Successful outbound connection

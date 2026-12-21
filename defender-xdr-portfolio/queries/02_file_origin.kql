@@ -1,0 +1,15 @@
+// Hunt: match recent creation to candidate execution (same device/hash/path).
+let Candidate = DeviceProcessEvents
+| where Timestamp > ago(7d) and ActionType == "ProcessCreated"
+| where InitiatingProcessFileName =~ "explorer.exe"
+| where FileName endswith ".exe" and FolderPath contains @"\Downloads\"
+| where isnotempty(SHA1)
+| project DeviceId, SHA1, ExecPath=tolower(FolderPath), ExecutionTime=Timestamp, ExecReportId=ReportId;
+DeviceFileEvents
+| where Timestamp > ago(7d) and ActionType == "FileCreated"
+| where isnotempty(SHA1)
+| project DeviceId, SHA1, CreatedPath=tolower(FolderPath), FileTime=Timestamp,
+          FileReportId=ReportId, FileName, FileOriginUrl, InitiatingProcessFileName
+| join kind=inner Candidate on DeviceId, SHA1
+| where CreatedPath == ExecPath and FileTime between (ExecutionTime - 15m .. ExecutionTime)
+| project DeviceId, FileTime, ExecutionTime, FileReportId, ExecReportId, FileName, FileOriginUrl, InitiatingProcessFileName

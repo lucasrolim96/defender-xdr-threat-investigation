@@ -1,0 +1,15 @@
+// Hunt: network actions from the exact process instance, not PID alone.
+let Candidate = DeviceProcessEvents
+| where Timestamp > ago(7d) and ActionType == "ProcessCreated"
+| where InitiatingProcessFileName =~ "explorer.exe"
+| where FileName endswith ".exe" and FolderPath contains @"\Downloads\"
+| where isnotnull(ProcessCreationTime)
+| project DeviceId, ActorPid=ProcessId, ActorStart=ProcessCreationTime, ExecTime=Timestamp, ExecReportId=ReportId;
+DeviceNetworkEvents
+| where Timestamp > ago(7d) and ActionType == "ConnectionSuccess"
+| project DeviceId, ActorPid=InitiatingProcessId, ActorStart=InitiatingProcessCreationTime,
+          NetworkTime=Timestamp, NetworkReportId=ReportId, InitiatingProcessFileName, RemoteIP, RemotePort
+| join kind=inner Candidate on DeviceId, ActorPid, ActorStart
+| where NetworkTime >= ExecTime
+| project DeviceId, NetworkTime, ExecReportId, NetworkReportId, ActorPid, ActorStart, InitiatingProcessFileName, RemoteIP, RemotePort
+| order by NetworkTime asc

@@ -1,0 +1,6 @@
+Timestamp,DeviceId,DeviceName,ReportId,ActionType,FileName,FolderPath,SHA1,ProcessId,ProcessCreationTime,InitiatingProcessFileName,AccountName
+2026-01-15T08:59:30Z,DEMO-WS-07,demo-ws-07.example,201,ProcessCreated,msedge.exe,C:\Program Files\Demo Browser\msedge.exe,6ff723d6d1140e4ab3b913f83badb830be81e3dc,3900,2026-01-15T08:59:30Z,explorer.exe,demo.user
+2026-01-15T09:02:00Z,DEMO-WS-07,demo-ws-07.example,202,ProcessCreated,document-viewer-update.exe,C:\Users\demo.user\Downloads\document-viewer-update.exe,a76d2a065ed0f0ec3804a7ad259cb4613ff89eba,4512,2026-01-15T09:02:00Z,explorer.exe,demo.user
+2026-01-15T09:02:04Z,DEMO-WS-12,demo-ws-12.example,203,ProcessCreated,approved-updater.exe,C:\Program Files\Demo Tools\approved-updater.exe,7e1b60c98006f8f3275bd18bedfaf784924dd665,4512,2026-01-15T09:02:04Z,services.exe,demo.user
+2026-01-15T09:03:00Z,DEMO-WS-07,demo-ws-07.example,204,ProcessCreated,calc.exe,C:\Windows\System32\calc.exe,a5de1248338ad7da8c0593e09f0fe456ca84ab58,4610,2026-01-15T09:03:00Z,explorer.exe,demo.user
+2026-01-15T09:22:00Z,DEMO-WS-07,demo-ws-07.example,205,ProcessCreated,approved-updater.exe,C:\Program Files\Demo Tools\approved-updater.exe,7e1b60c98006f8f3275bd18bedfaf784924dd665,4512,2026-01-15T09:22:00Z,services.exe,demo.user

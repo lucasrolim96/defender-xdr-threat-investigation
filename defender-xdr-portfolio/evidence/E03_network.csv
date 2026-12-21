@@ -1,0 +1,3 @@
+Timestamp,DeviceId,DeviceName,ReportId,ActionType,InitiatingProcessId,InitiatingProcessCreationTime,InitiatingProcessFileName,RemoteIP,RemotePort
+2026-01-15T09:02:05Z,DEMO-WS-07,demo-ws-07.example,302,ConnectionSuccess,4512,2026-01-15T09:02:00Z,document-viewer-update.exe,203.0.113.42,443
+2026-01-15T09:04:00Z,DEMO-WS-07,demo-ws-07.example,304,ConnectionSuccess,4512,2026-01-15T09:02:00Z,document-viewer-update.exe,203.0.113.42,443
