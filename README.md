@@ -1,36 +1,48 @@
 # Endpoint Threat Investigation | Microsoft Defender XDR & KQL
 
-**Independent SOC portfolio demonstration · DEMO-IR-001**
+**SOC / Blue Team portfolio · Independent synthetic case study (DEMO-IR-001)**
 
-A reproducible, fictional case study of a suspicious downloaded executable, unusual outbound connections and a possible persistence mechanism.
+This repository presents an **independent, fictional investigation** built from synthetic Microsoft Defender–style telemetry. It demonstrates evidence correlation, analytical reasoning, KQL hunting design, and incident-response planning **without sharing confidential certification-assessment material**.
 
-> **Evidence provenance:** All telemetry, identifiers, file names, hashes and addresses were created for this project. CSV analysis and assertions were executed locally with Python. KQL templates were not executed against a live Defender tenant. Figures are generated from synthetic data, not portal screenshots. No malware was executed. The draft was prepared with AI assistance and is not evidence of independent production work or a Microsoft credential.
+> **Evidence and limitations:** All events, entities, and indicators are synthetic. A local Python correlation script was executed and checked; the KQL templates have **not** been tested in a live Microsoft Defender tenant. No malicious payload was run, no actual incident was investigated, and no production response action occurred. Drafted with AI assistance and intended for author review.
 
-## Project files
+## Explore the complete case
 
-[Download the complete portfolio (ZIP)](Defender_XDR_SOC_Portfolio.zip)
+**[📖 Full investigation README](defender-xdr-portfolio/README.md)** · **[🇧🇷 Versão em português](defender-xdr-portfolio/README.pt-BR.md)**
 
-The archive includes the technical investigation report (PDF and Markdown), English and Portuguese documentation, four synthetic telemetry tables, five KQL templates, evidence CSVs, generated charts, SHA-256 manifest and a reproducible Python script.
+**[📑 Technical Investigation Report](defender-xdr-portfolio/report/Technical_Investigation_Report.md)** · **[📄 Download/view PDF](defender-xdr-portfolio/report/Technical_Investigation_Report.pdf)**
 
-## Investigation at a glance
+![Synthetic incident timeline](defender-xdr-portfolio/evidence/E06_timeline.png)
 
-| Scope | Outcome |
-|---|---|
-| Data reviewed | 15 synthetic events across four Defender-style tables |
-| Evidence linked | 5 events: file creation, process creation, two network events, one registry event |
-| Validation | Local assertions, including two misleading PID matches |
-| Response | Proposed escalation, containment and evidence preservation; not executed |
+![Synthetic endpoint event correlation](defender-xdr-portfolio/evidence/E07_correlation.png)
 
-## Analyst workflow
+## What the investigation demonstrates
 
-Correlate file creation and process execution using device, hash, path and a bounded time window. Correlate network and registry actions using device, process ID and process creation time. Evaluate alternative explanations, document evidence gaps, map applicable behavior to MITRE ATT&CK and recommend appropriate response actions.
+| Component | Demonstration |
+| --- | --- |
+| Evidence collection | 15 generated events across file, process, network and registry tables |
+| Triage | A suspicious downloaded executable and its process lineage |
+| Correlation | Five related events; two misleading process-ID matches excluded |
+| Detection engineering | Five KQL templates for exploration and candidate detection |
+| Incident response | Documented recommendations and evidence-handling considerations |
+| Reproducibility | Deterministic Python fixture generation, validation JSON, SHA-256 hashes |
 
-## Reproduce locally
+## Browse project files
 
-Extract the archive and run `python tools/build_demo.py` from the extracted project directory. Python 3.10+ is sufficient for CSV analysis; Matplotlib is optional for charts.
+| Folder / document | Purpose |
+| --- | --- |
+| [Technical report](defender-xdr-portfolio/report/Technical_Investigation_Report.md) | Investigation methodology, findings, ATT&CK mapping, technical conclusion |
+| [KQL queries](defender-xdr-portfolio/queries/) | Advanced Hunting design examples; not deployed or live-tested |
+| [Telemetry](defender-xdr-portfolio/data/) | Four synthetic Defender-style data tables |
+| [Evidence](defender-xdr-portfolio/evidence/) | Filtered CSVs, visuals, validation and integrity manifest |
+| [Python generation script](defender-xdr-portfolio/tools/build_demo.py) | Reproducible local analysis and fixtures |
+| [Reproduction and safety guide](defender-xdr-portfolio/REPRODUCE.md) | How to reproduce safely and gather independent authorized evidence |
+| [References](defender-xdr-portfolio/REFERENCES.md) | Public technical documentation |
 
-## Skills
+**Local reproduction:** From the `defender-xdr-portfolio/` directory, run `python tools/build_demo.py` (Python 3.10+; Matplotlib is optional for generating plots).
 
-Endpoint telemetry analysis · KQL query design · evidence correlation · network triage · persistence investigation · MITRE ATT&CK · incident reporting · response planning.
+## Skills highlighted
 
-This independent synthetic demonstration does not include confidential assessment screenshots, instructions, credentials or real endpoint exports. Demo indicators must not be used as a real blocklist.
+`SOC triage` · `Blue Team` · `KQL` · `Endpoint telemetry` · `Threat hunting` · `Evidence correlation` · `MITRE ATT&CK` · `Incident response` · `Technical reporting`
+
+**Ethical publication note:** This is not a reproduction of any Microsoft assessment, a source of exam answers, or proof of a credential. Never upload screenshots, questions, lab exports, credentials, tenant identifiers or confidential materials from credential evaluations.
