@@ -4,7 +4,7 @@
 
 A reproducible, fictional case study of a suspicious downloaded executable, unusual outbound connections and a possible persistence mechanism. It demonstrates a Defender XDR–oriented investigation workflow without exposing confidential assessment content, corporate telemetry or real credentials.
 
-> **Evidence provenance:** All telemetry, identifiers, file names, hashes and addresses in the demonstration were created for this project. The CSV analysis and its assertions were executed locally with Python. The KQL files are original, schema-oriented templates for Microsoft Defender Advanced Hunting; they were **not** executed against a live Defender tenant. The figures are generated from the dataset, not screenshots of Defender. No malware was executed. The draft was prepared with AI assistance and is not evidence of independent production work or a Microsoft credential.
+> **Evidence provenance:** All telemetry, identifiers, file names, hashes and addresses in the demonstration were created for this project. The CSV analysis and its assertions were executed locally with Python. The KQL files are original, schema-oriented templates for Microsoft Defender Advanced Hunting; they were **not** executed against a live Defender tenant. The figures are generated from the dataset, not screenshots of Defender. No malware was executed. This demonstration is not evidence of production work or a Microsoft credential.
 
 **[Read the technical investigation report](report/Technical_Investigation_Report.md)** · **[PDF version](report/Technical_Investigation_Report.pdf)** · **[Português](README.pt-BR.md)**
 
