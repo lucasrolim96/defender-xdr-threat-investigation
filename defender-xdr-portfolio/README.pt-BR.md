@@ -21,4 +21,4 @@ Um arquivo executável fictício é criado no diretório Downloads de uma estaç
 - [Evidências e verificações](evidence/)
 - [Reprodução local](REPRODUCE.md)
 
-A análise em Python foi executada localmente; as consultas KQL são modelos originais baseados na documentação pública, não foram testadas em um tenant Defender ativo. Os gráficos são visualizações dos CSVs e **não são screenshots do portal**. O material foi preparado com auxílio de IA e requer revisão do autor antes de publicação. Para demonstrar experiência prática real, reproduza o fluxo em um laboratório independente autorizado e documente somente as evidências desse ambiente.
+A análise em Python foi executada localmente; as consultas KQL são modelos originais baseados na documentação pública, não foram testadas em um tenant Defender ativo. Os gráficos são visualizações dos CSVs e **não são screenshots do portal**. Para demonstrar experiência prática real, reproduza o fluxo em um laboratório independente autorizado e documente somente as evidências desse ambiente.
