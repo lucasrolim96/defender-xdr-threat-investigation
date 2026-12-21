@@ -26,7 +26,7 @@ For an independent lab, capture your OWN allowed screenshots:
 No screenshot from a credential assessment should be published, even redacted. Do not include assessment instructions, answers, tenant names, screenshots, scripts, raw exports, or assessment-derived details. Safe evidence elsewhere: share only properly authorized non-confidential records; sanitize identifiers and public-network addresses, token strings, enrollment links, URLs, emails, account SID, hardware ID, MAC, device IDs, cookies and tenant IDs. Check visible pixels, labels and metadata; use opaque redactions and export a flattened copy; visually verify. Never place raw files in Git: rewriting a commit is not a guarantee of deletion.
 
 ## GitHub publication
-- Review both READMEs and the report; retain the explicit synthetic provenance and AI-assisted draft disclosure.
+- Review both READMEs and the report; retain the explicit synthetic provenance and technical limitations.
 - Create a separate repository, e.g. `defender-xdr-threat-investigation`, or add this folder as a distinct project inside your portfolio.
 - Upload this directory's contents (not the outer ZIP). Commit after reviewing files.
 - If you repeat the investigation personally, update evidence and provenance with actual actions, results and dates. Do not claim verification, real EDR execution, credential award or incident response that has not occurred.
