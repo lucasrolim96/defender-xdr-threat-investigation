@@ -7,7 +7,7 @@
 **Classification:** Suspicious behavior in a synthetic scenario · **Priority:** High  
 **Analytical confidence:** High for observed correlations; limited for inferred attacker intent
 
-> Provenance: all observations below refer to generated CSV fixtures. The Python analysis was executed and verified locally. KQL templates were drafted from public Defender schema documentation but not run in a live Defender tenant. No live endpoint, threat, account, credential result or production response is represented. Original project drafted with AI assistance for portfolio review.
+> Provenance: all observations below refer to generated CSV fixtures. The Python analysis was executed and verified locally. KQL templates were drafted from public Defender schema documentation but not run in a live Defender tenant. No live endpoint, threat, account, credential result or production response is represented.
 
 ## 1. Executive summary
 An executable named `document-viewer-update.exe` appears in a fictional workstation's Downloads folder. A later process-creation record shows Explorer launching the same image. The process instance is associated with two successful outbound connections and a Run-key value referring to its path. That combination justifies elevated triage in the synthetic case. It does not establish actual malware, attacker intent, initial-access method, data loss, or successful persistence after reboot.
